@@ -229,3 +229,7 @@ Run the application locally and save screenshots into `screenshots/`, then uncom
 ## License
 
 MIT — Built for educational assignment submission.
+
+## Demo Video Link
+
+file:///C:/Users/AAyush/.gemini/antigravity/scratch/medicare-clinic/Recording%202026-12-24%20133126.mp4
