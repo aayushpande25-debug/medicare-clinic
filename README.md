@@ -232,4 +232,8 @@ MIT — Built for educational assignment submission.
 
 ## Demo Video Link
 
-file:///C:/Users/AAyush/.gemini/antigravity/scratch/medicare-clinic/Recording%202026-12-24%20133126.mp4
+https://github.com/user-attachments/assets/3d9ebe70-a4f6-4333-b15c-22c32f6250d3
+
+
+
+
